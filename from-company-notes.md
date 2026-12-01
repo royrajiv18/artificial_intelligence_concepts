@@ -16,3 +16,13 @@ Similarity Scoring
     -- cosine similarity focuses on the direction of the vectors
     -- Inner product(dot product) considers both direction and magnitude of the vectors
     -- Squared Euclidean distance(L2 squared) measures the straight line distance b/w the vectors
+Indexing
+- Comparing the query vector with every single vector in a database is inefficient
+- Similarity search uses indexing to improve efficiency by grouping similar vectors
+- Enables searches to focus on smaller areas where similar embeddings already exist
+- Common indexing techniques: Inverted file indices and hierarchical navigable small words
+Vector Databases
+- Vector databases(VDB) simplify interactions with embeddings
+- VDBs manage storage, retrieval and querying complexities
+- Chroma is a user-friendly, open-source vector databses
+
