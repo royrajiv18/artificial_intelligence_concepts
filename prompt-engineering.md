@@ -26,4 +26,3 @@ How to choose the right prompting strategy -
   -- instruction based prompting - you need tone, structure or role guidance, o/p style matters, you want behavior controlled by explicit directions. Ex - rewriting text professionally, generating beginner friendly explanations, formatting as bullets or tables
   -- few shot - o/p shape is inconsistent, the task is nuanced, examples clarify what "good o/p" looks like, categories or formatting are subtle. Ex - support ticket labelling, domaiin specific extraction, specialized text transformation
   -- structured o/p prompting - code depends on exact fields, responses are stored or processed programmatically, reliability matters more than creative freedom. Ex - workflow automation, dashboards, ticket routing, report generation
-  -- 
