@@ -15,3 +15,8 @@ features -
 - live stream
 - photo gallery
 - and much more features that we can add
+
+Next major steps - 
+- PRD (product requirements document)
+- System Design document
+- Database Design document
