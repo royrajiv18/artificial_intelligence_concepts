@@ -16,8 +16,11 @@ features -
 - photo gallery
 - and much more features that we can add
 
-Next major steps - 
+Major steps - 
+- Ideation
+- Features (Rough)
+- Features Finalization for MVP
 - PRD (product requirements document)
-- System Design document
+- System Design/Architecture document
 - Database Design document
 - API Design Doc
