@@ -24,3 +24,5 @@ Major steps -
 - System Design/Architecture document
 - Database Design document
 - API Design Doc
+- UI/UX Design - Preferred Stitch by Google
+- Coding/Development - VSCode using Codex
